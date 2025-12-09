@@ -1,6 +1,10 @@
 ## 1. Purpose:
+Represent a platform user account,
 
 ## 2. Primary Key:
+| Key           | Description                      |
+| ------------- |:-------------:|
+| id      | Unique identifier auto generate by Django     |
 
 ## 3. Superkeys & Candidate Keys:
 
