@@ -1,7 +1,3 @@
----
-hide: true
----
-
 ## 1. Purpose:
 
 ## 2. Primary Key:
@@ -20,7 +16,3 @@ hide: true
 
 ## 9. Sample Rows
 
-
----
-hide: true
----
