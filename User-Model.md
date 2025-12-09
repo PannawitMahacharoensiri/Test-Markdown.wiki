@@ -1,3 +1,7 @@
+---
+hide: true
+---
+
 ## 1. Purpose:
 
 ## 2. Primary Key:
