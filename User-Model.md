@@ -1,10 +1,10 @@
-## 1. Purpose:
+## 1. Purpose
 Stores core account information, authentication fields, and role flags used for access control and identification on the platform.
 
-## 2. Primary Key:
+## 2. Primary Key
 __Primary Key : id__ *(Unique identifier auto generate by Django)*
 
-## 3. Superkeys & Candidate Keys:
+## 3. Superkeys & Candidate Keys
 __Super Keys:__<br>
 Any attribute set containing at least one candidate key.<br>
 Examples:
@@ -18,10 +18,10 @@ __Candidate Keys:__
 - {email}
 - {phone}
 
-## 4. Foreign Keys:
+## 4. Foreign Keys
 “No foreign keys.”
 
-## 5. Attributes:
+## 5. Attributes
 | Attribute     | Type         |  Null |   Description       | Example |
 | ------------- |:------------:|:-----:|:-------------------:| :-----------:|
 | id            |  bigint      | No | <p> System-generated primary identifier for the user record. <p/> |    1   |
@@ -33,7 +33,7 @@ __Candidate Keys:__
 | created_at    | timestamp    | No | <p> Record creation timestamp. <p/> |  2025-01-10 09:30:12    |
 | updated_at    | timestamp    | No | <p> Timestamp of last modification. <p/> |   2025-01-10 10:03:55   |
 
-## 6. Constraints:
+## 6. Constraints
 #### Database Contrain: 
 - **UNIQUE :** email, phone 
 - **NOT NULL :** id, name, email, phone, password_hash, is_host, created_at, updated_at
