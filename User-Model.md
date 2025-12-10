@@ -1,5 +1,5 @@
 ## 1. Purpose
-Stores core account information, authentication fields, and role flags used for access control and identification on the platform.
+Stores core account information, authentication fields, and role flag. used to identify users and grant different functionalities based on role flag.
 
 ## 2. Primary Key
 __Primary Key : id__ *(Unique identifier auto generate by Django)*
@@ -60,3 +60,7 @@ __Candidate Keys:__
 | id  | name |   email     |   phone | password_hash | is_host | created_at |updated_at |
 | ----|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|:-----------:|:-----------:|
 | 1|Alice|alice@test.com|+66812345678| abcd|True| 2025-01-10 09:30:12 | 2025-01-10 10:03:55 |
+| 2|John| John@hotmail.com|+441238981839| LoveDB | False | 2025-02-01 08:12:33 | 2025-02-01 08:45:20 |
+| 3|Jane| Jane@gmail.com|+66812345678| mypassword |True| 2025-01-29 14:03:10 | 2025-01-29 17:21:49 |
+| 4|Dan| Nad@test.com|+66812345678| DanNad |False| 2025-01-15 10:55:02 | 2025-01-16 09:12:18 |
+| 5|Gone| Going@gmail.com|+66812345678| comeback56 |True| 2025-02-10 09:00:00 | 2025-02-10 09:00:00 |
