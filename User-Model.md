@@ -1,14 +1,15 @@
+## 1. Purpose:
 Contain User information, Such as User Role flags, their information and their contact info 
 
 ## 2. Primary Key:
-**PK : id** (Unique identifier auto generate by Django)
+**Primary Key : id** (Unique identifier auto generate by Django)
 
 ## 3. Superkeys & Candidate Keys:
 #### Super Keys:
 - {id}
 - {email}
 - {phone}
-- {name, email} etc.
+- {name, email}__,__  {id, name, is_host} __etc.__
 
 #### Candidate Keys:
 - {id}
@@ -21,12 +22,12 @@ Contain User information, Such as User Role flags, their information and their c
 ## 5. Attributes:
 | Attribute  | Type |    Null     |   Description | Example |
 | ------------- |:-------------:|:-----------:|:-----------:| :-----------:|
-| id     | right foo     |             |           |       |
-| name      | right bar     |             |           |       |
-| email      | right baz     |             |           |       |
-| phone      | right baz     |             |           |       |
-| password_hash    | right baz     |             |           |       |
-| is_host      | right baz     |             |           |       |
+| id     | right foo     |   False          |           |       |
+| name      | right bar     |    False         |           |       |
+| email      | right baz     |   False          |           |       |
+| phone      | right baz     |   False          |           |       |
+| password_hash    | right baz     |  False           |           |       |
+| is_host      | right baz     |   False          |           |       |
 
 ## 6. Constraints:
 ### <u>Database Contrain</u>
