@@ -47,7 +47,7 @@ __Candidate Keys:__
 - **phone →** id, name, email, password_hash, is_host
 
 ## 8. Normalization Notes
-Satisfies 1NF: table has primary key.
+- Satisfies 1NF: primary key of User table is "id".
 
 ## 9. Sample Rows
 | id  | name |   email     |   phone | password_hash | is_host | created_at |updated_at |
