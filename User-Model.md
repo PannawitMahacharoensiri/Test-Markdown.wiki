@@ -23,17 +23,20 @@ Contain User information, Such as User Role flags, their information and their c
 | Attribute  | Type |    Null     |   Description | Example |
 | ------------- |:-------------:|:-----------:|:-----------:| :-----------:|
 | id     | right foo     |   False          |           |       |
-| name      | right bar     |    False         |           |       |
+| name      | CharField(255)     |    False         |  <p> Stores either the user's firstname or nickname.<p/>  |       |
 | email      | right baz     |   False          |           |       |
-| phone      | right baz     |   False          |           |       |
+| phone      | right baz     |   False          |  <p>Stores the phone number in normalized international (E.164) format. <p/>         |       |
 | password_hash    | right baz     |  False           |           |       |
 | is_host      | right baz     |   False          |           |       |
 
 ## 6. Constraints:
-### <u>Database Contrain</u>
+#### Database Contrain: 
+- phone number must has length in between 13-16 characters.
 
-### <u>Business Logic Constraints</u>
-
+#### Business Logic Constraints: 
+- phone must be contain in international telephone E.164 phone format.
+- User is renter as a default.
+- User that not a host can't rent out the land. 
 
 ## 7. Functional Dependencies
 - **id →** name, email, phone, password_hash, is_host
@@ -43,3 +46,6 @@ Contain User information, Such as User Role flags, their information and their c
 ## 8. Normalization Notes
 
 ## 9. Sample Rows
+| id  | name |   email     |   phone | password_hash | is_host |
+| ----|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|
+| 1|Alice|alice@test.com|+66812345678| abcd|True|
