@@ -38,11 +38,11 @@ __Candidate Keys:__
 - **UNIQUE :** email, phone 
 - **NOT NULL :** id, name, email, phone, password_hash, is_host, created_at, updated_at
 - **Check Constraint :**
-    - "phone" must be between 10 and 16 characters (depending on country code).
+    - "phone" attribute must be between 10 and 16 characters (depending on country code).
     - "updated_at" must be greater or equal to "created_at".
 
 #### Business Logic Constraints: 
-- "phone" data must follow E.164 formatting before being stored.
+- "phone" attribute must follow E.164 formatting before being stored.
 - Every user is renter role as default.
 - Users who are not hosts cannot publish or manage venues.
 
@@ -52,9 +52,9 @@ __Candidate Keys:__
 - **phone →** id, name, email, password_hash, is_host
 
 ## 8. Normalization Notes
-- Satisfies 1NF: primary key of User table is "id".
-- Satisfies 2NF:
-- Satisfies 3NF
+- Satisfies 1NF: All columns contain atomic value with same type and unique name.
+- Satisfies 2NF: The primary key is a single-field attribute(id), so no partial dependencies exist.
+- Satisfies 3NF: All non-key attributes depend only on the key and not on other non-key attributes.
 
 ## 9. Sample Rows
 | id  | name |   email     |   phone | password_hash | is_host | created_at |updated_at |
