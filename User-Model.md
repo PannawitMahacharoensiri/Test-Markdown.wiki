@@ -20,16 +20,16 @@ __Candidate Keys:__
 “No foreign keys.”
 
 ## 5. Attributes:
-| Attribute  | Type |    Null     |   Description | Example |
-| ------------- |:-------------:|:-----------:|:-----------:| :-----------:|
-| id     |  bigint    |   False          |    User identifier.       |    1   |
-| name      | varchar(255)     |    False         |  <p> Stores either the user's firstname or nickname.<p/>  |  Jim     |
-| email      | right baz     |   False          | <p>  User contract email <p/>          |   JimReal@gmail.com    |
-| phone      | varchar(25)     |   False          |  <p>User contract phone number.          |       |
-| password_hash    | varchar(255)       |  False           |           |  zyxza     |
-| is_host      | boolean     |   False          |           |  False     |
-| created_at     | timestamp     |   False          |           |      |
-| updated_at     | timestamp     |   False          |           |      |
+| Attribute     | Type         |  Null |   Description       | Example |
+| ------------- |:------------:|:-----:|:-------------------:| :-----------:|
+| id            |  bigint      | False | <p> System-generated primary identifier for the user record. <p/> |    1   |
+| name          | varchar(255) | False | <p> User-provided display name (first name or nickname). <p/> |  Jim     |
+| email         | right baz    | False | <p> Unique contact email used as an alternate identifier. <p/> |   JimReal@gmail.com    |
+| phone         | varchar(25)  | False | <p> Unique phone number stored in normalized E.164 format. <p/> |       |
+| password_hash | varchar(255) | False | <p> Hash of the user’s authentication password. <p/> |  zyxza     |
+| is_host       | boolean      | False | <p> Flag indicating whether the user is permitted to create venues. <p/> |  False     |
+| created_at    | timestamp    | False | <p> Record creation timestamp. <p/> |      |
+| updated_at    | timestamp    | False | <p> Timestamp of last modification. <p/> |      |
 
 ## 6. Constraints:
 #### Database Contrain: 
