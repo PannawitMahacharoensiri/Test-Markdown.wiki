@@ -22,10 +22,10 @@ __Candidate Keys:__
 ## 5. Attributes:
 | Attribute  | Type |    Null     |   Description | Example |
 | ------------- |:-------------:|:-----------:|:-----------:| :-----------:|
-| id     |  bigint    |   False          |           |    1   |
+| id     |  bigint    |   False          |    User identifier.       |    1   |
 | name      | varchar(255)     |    False         |  <p> Stores either the user's firstname or nickname.<p/>  |  Jim     |
-| email      | right baz     |   False          |           |   JimReal@gmail.com    |
-| phone      | varchar(25)     |   False          |  <p>Stores the phone number in normalized international (E.164) format. <p/>         |       |
+| email      | right baz     |   False          | <p>  User contract email <p/>          |   JimReal@gmail.com    |
+| phone      | varchar(25)     |   False          |  <p>User contract phone number.          |       |
 | password_hash    | varchar(255)       |  False           |           |  zyxza     |
 | is_host      | boolean     |   False          |           |  False     |
 | created_at     | timestamp     |   False          |           |      |
