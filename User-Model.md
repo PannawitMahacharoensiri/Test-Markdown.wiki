@@ -5,7 +5,9 @@ Stores core account information, authentication fields, and role flags used for 
 __Primary Key : id__ *(Unique identifier auto generate by Django)*
 
 ## 3. Superkeys & Candidate Keys:
-__Super Keys:__
+__Super Keys:__<br>
+Any attribute set containing at least one candidate key.<br>
+Examples:
 - {id}
 - {email}
 - {phone}
