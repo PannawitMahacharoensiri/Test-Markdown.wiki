@@ -35,15 +35,15 @@ __Candidate Keys:__
 
 ## 6. Constraints:
 #### Database Contrain: 
-- **UNIQUE :** id, email, phone 
-- **NOT NULL :** “All data.”
-- "phone" data must be in length between 13-16 characters.
-- "updated_at" must always older than "created_at".
+- **UNIQUE :** email, phone 
+- **NOT NULL :** id, name, email, phone, password_hash, is_host, created_at, updated_at
+- "phone" must be between 10 and 16 characters (depending on country code).
+- "updated_at" must be greater or equal to "created_at".
 
 #### Business Logic Constraints: 
 - "phone" data must follow E.164 formatting before being stored.
 - Every user is renter role as default.
-- Users that not a host can't publish or manage venues data.
+- Users who are not hosts cannot publish or manage venues.
 
 ## 7. Functional Dependencies
 - **id →** name, email, phone, password_hash, is_host
