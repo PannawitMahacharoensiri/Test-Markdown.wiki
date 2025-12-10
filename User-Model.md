@@ -24,24 +24,26 @@ __Candidate Keys:__
 ## 5. Attributes:
 | Attribute     | Type         |  Null |   Description       | Example |
 | ------------- |:------------:|:-----:|:-------------------:| :-----------:|
-| id            |  bigint      | False | <p> System-generated primary identifier for the user record. <p/> |    1   |
-| name          | varchar(255) | False | <p> User-provided display name (first name or nickname). <p/> |  Jim     |
-| email         | right baz    | False | <p> Unique contact email used as an alternate identifier. <p/> |   JimReal@gmail.com    |
-| phone         | varchar(25)  | False | <p> Unique phone number stored in normalized E.164 format. <p/> | +39812389678 |
-| password_hash | varchar(255) | False | <p> Hash of the user’s authentication password. <p/> |  zyxza     |
-| is_host       | boolean      | False | <p> Flag indicating whether the user is permitted to create venues. <p/> |  False     |
-| created_at    | timestamp    | False | <p> Record creation timestamp. <p/> |      |
-| updated_at    | timestamp    | False | <p> Timestamp of last modification. <p/> |      |
+| id            |  bigint      | No | <p> System-generated primary identifier for the user record. <p/> |    1   |
+| name          | varchar(255) | No | <p> User-provided display name (first name or nickname). <p/> |  Jim     |
+| email         | email    | No | <p> Unique contact email used as an alternate identifier. <p/> |   JimReal@gmail.com    |
+| phone         | varchar(25)  | No | <p> Unique phone number stored in normalized E.164 format. <p/> | +39812389678 |
+| password_hash | varchar(255) | No | <p> Hash of the user’s authentication password. <p/> |  zyxza     |
+| is_host       | boolean      | No | <p> Flag indicating whether the user is permitted to create venues. <p/> |  False     |
+| created_at    | timestamp    | No | <p> Record creation timestamp. <p/> |  2025-01-10 09:30:12    |
+| updated_at    | timestamp    | No | <p> Timestamp of last modification. <p/> |   2025-01-10 10:03:55   |
 
 ## 6. Constraints:
 #### Database Contrain: 
-- Unique : email, phone 
-- phone number must has length in between 13-16 characters.
+- **UNIQUE :** id, email, phone 
+- **NOT NULL :** “All data.”
+- "phone" data must be in length between 13-16 characters.
+- "updated_at" must always older than "created_at".
 
 #### Business Logic Constraints: 
-- phone must be contain in international telephone (E.164) phone format.
-- User is renter as a default.
-- User that not a host can't rent out the land. 
+- "phone" data must follow E.164 formatting before being stored.
+- Every user is renter role as default.
+- Users that not a host can't publish or manage venues data.
 
 ## 7. Functional Dependencies
 - **id →** name, email, phone, password_hash, is_host
@@ -50,8 +52,10 @@ __Candidate Keys:__
 
 ## 8. Normalization Notes
 - Satisfies 1NF: primary key of User table is "id".
+- Satisfies 2NF:
+- Satisfies 3NF
 
 ## 9. Sample Rows
 | id  | name |   email     |   phone | password_hash | is_host | created_at |updated_at |
 | ----|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|:-----------:|:-----------:|
-| 1|Alice|alice@test.com|+66812345678| abcd|True| | |
+| 1|Alice|alice@test.com|+66812345678| abcd|True| 2025-01-10 09:30:12 | 2025-01-10 10:03:55 |
