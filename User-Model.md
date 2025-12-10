@@ -25,7 +25,7 @@ __Candidate Keys:__
 | id            |  bigint      | False | <p> System-generated primary identifier for the user record. <p/> |    1   |
 | name          | varchar(255) | False | <p> User-provided display name (first name or nickname). <p/> |  Jim     |
 | email         | right baz    | False | <p> Unique contact email used as an alternate identifier. <p/> |   JimReal@gmail.com    |
-| phone         | varchar(25)  | False | <p> Unique phone number stored in normalized E.164 format. <p/> |       |
+| phone         | varchar(25)  | False | <p> Unique phone number stored in normalized E.164 format. <p/> | +39812389678 |
 | password_hash | varchar(255) | False | <p> Hash of the user’s authentication password. <p/> |  zyxza     |
 | is_host       | boolean      | False | <p> Flag indicating whether the user is permitted to create venues. <p/> |  False     |
 | created_at    | timestamp    | False | <p> Record creation timestamp. <p/> |      |
