@@ -37,8 +37,9 @@ __Candidate Keys:__
 #### Database Contrain: 
 - **UNIQUE :** email, phone 
 - **NOT NULL :** id, name, email, phone, password_hash, is_host, created_at, updated_at
-- "phone" must be between 10 and 16 characters (depending on country code).
-- "updated_at" must be greater or equal to "created_at".
+- **Check Constraint :**
+    - "phone" must be between 10 and 16 characters (depending on country code).
+    - "updated_at" must be greater or equal to "created_at".
 
 #### Business Logic Constraints: 
 - "phone" data must follow E.164 formatting before being stored.
