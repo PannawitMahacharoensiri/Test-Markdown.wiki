@@ -1,5 +1,5 @@
 ## 1. Purpose:
-Contain User information, Such as User Role flags, their information and their contact info 
+Stores core account information, authentication fields, and role flags used for access control and identification on the platform.
 
 ## 2. Primary Key:
 __Primary Key : id__ *(Unique identifier auto generate by Django)*
