@@ -32,11 +32,11 @@ __Candidate Keys:__
 | updated_at     | timestamp     |   False          |           |      |
 
 ## 6. Constraints:
-### Database Contrain: 
+#### Database Contrain: 
 - Unique : email, phone 
 - phone number must has length in between 13-16 characters.
 
-### Business Logic Constraints: 
+#### Business Logic Constraints: 
 - phone must be contain in international telephone (E.164) phone format.
 - User is renter as a default.
 - User that not a host can't rent out the land. 
