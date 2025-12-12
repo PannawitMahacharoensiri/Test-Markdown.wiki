@@ -1,9 +1,6 @@
-# Summary
+# Side Bar
 
-* ## [Home](README.md)
-
-* Database Schema
-  * [User Model](user-model.md)
-
-* Hidden Pages
-  * [User Model – Direct Link Only](https://github.com/PannawitMahacharoensiri/Test-Markdown/wiki/User-Model) {: .no-sidebar }
+* ## [Home](https://github.com/Panthutk/Community-Space-DB/wiki)
+* ## Database Schema
+  * [User Model](https://github.com/Panthutk/Community-Space-DB/wiki/User-Model)
+  * ### [Venue Model](https://github.com/Panthutk/Community-Space-DB/wiki/Venue-Model)
