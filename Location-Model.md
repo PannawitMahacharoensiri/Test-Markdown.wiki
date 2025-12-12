@@ -25,4 +25,4 @@ __Primary Key : id__ *(Unique identifier auto generate by Django)*
 ## 9. Sample Rows
 | id  | name |   owner     |   venue_type | address | city | province | country | google_map_link | description | created_at | updated_at |
 | ----|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|:-----------:|:-----:| :--------:|:-------:|:-------:|:------:|
-| 1|Building 10 - Faculty of Engineering Kasetsart University|5|GRID| 50 Ngamwongwan Road, Lat Yao|Chatuchak| Bangkok | Thailand | https://maps.app.goo.gl/VnHucSDZNaJHtm5v7 |  | 
+| 1|Building 10 - Faculty of Engineering Kasetsart University|5|GRID| 50 Ngamwongwan Road, Lat Yao|Chatuchak| Bangkok | Thailand | https://maps.app.goo.gl/VnHucSDZNaJHtm5v7 | | 2025-11-12 10:11:12 | 2025-11-12 10:11:12 |
