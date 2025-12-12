@@ -1,6 +1,6 @@
 # Summary
 
-* [Home](README.md)
+* ## [Home](README.md)
 
 * Database Schema
   * [User Model](user-model.md)
