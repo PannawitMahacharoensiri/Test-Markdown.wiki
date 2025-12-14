@@ -37,18 +37,19 @@ __Candidate Keys:__
 
 ## 6. Constraints
 #### Database Contrain: 
-- **UNIQUE :** email, phone 
-- **NOT NULL :** id, name, email, phone, password_hash, created_at, updated_at
+- **UNIQUE :** "None"
+- **NOT NULL :** id, name, owner, venue_type, address, city, province, country, created_at, updated_at
 - **Check Constraint :**
-    - "phone" attribute must be between 10 and 16 characters (depending on country code).
-    - "updated_at" must be greater or equal to "created_at".
+    - Every Venue must has owner.
+    - The Venue owner is User who create that Venue, and Venue ownership can't be give to other people by User later. 
 
 #### Business Logic Constraints: 
 - multiple Venue can has the same {address, city, province, country}, but we treat that situation as outliners so that why we has description field.  
 - Users can't manage other user Venue.
+- Same Owner can't create Venue with the same name even other data is different.
 
 ## 7. Functional Dependencies
-- **id →** name, email, phone, password_hash
+- **id →** name, owner, phone, password_hash
 - **email →** id, name, phone, password_hash
 - **phone →** id, name, email, password_hash
 
